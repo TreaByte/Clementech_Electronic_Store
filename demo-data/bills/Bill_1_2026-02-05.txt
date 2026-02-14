@@ -1,0 +1,12 @@
+Sales Receipt
+Bill Number: 1
+Buyer: Matis Dionizi
+Date: 2026-02-05
+Created by: Demo.Cashier
+
+Items:
+ID: 0987Item name: iPad M5Brand: ApplePrice:2000.0
+
+Total (before discount): 2000.0
+Discount: 1000.0
+Price after discount: 1000.0

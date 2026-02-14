@@ -1,0 +1,13 @@
+Sales Receipt
+Bill Number: 6
+Buyer: Klodi
+Date: 2026-02-04
+Created by: Demo.Cashier
+
+Items:
+ID: 1234Item name: iPhone 20Brand: ApplePrice:1200.0
+ID: 0987Item name: iPad M5Brand: ApplePrice:2000.0
+
+Total (before discount): 3200.0
+Discount: 1000.0
+Price after discount: 2200.0

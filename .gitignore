@@ -1,0 +1,67 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.kotlin
+
+### IntelliJ IDEA ###
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+
+### IntelliJ ###
+.idea/
+*.iml
+out/
+target/
+build/
+
+
+### Runtime generated data ###
+/*.dat
+/bills/
+
+/demo-data/README.md
+
+### keep demo tracked ###
+!/demo-data/
+!/demo-data/**
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Secrets ###
+.env
+*.key
+*.pem
+credentials.json
+secrets.json
+application.properties
+application.yml
+config.properties
